@@ -17,10 +17,6 @@ return [
     'sellable'   => true,
     'price_from' => 49,
     'currency'   => 'EUR',
-    'lead'       => [
-        'en' => 'Scheduled backups and FTP or folder copies are already in this free plugin. PRO puts the copies further away, keeps them smaller and gets you back faster. Every feature ships in the current release.',
-        'pl' => 'Harmonogram kopii i kopie na FTP lub do folderu są już w tej darmowej wtyczce. PRO wysyła kopie dalej, zmniejsza je i szybciej przywraca witrynę. Każda funkcja jest w bieżącym wydaniu.',
-    ],
     'features'   => [
         [
             'en' => ['title' => 'Incremental backups', 'desc' => 'Scheduled backups store only the files that changed, and every archive still carries the full database.'],
