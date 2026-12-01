@@ -47,3 +47,11 @@ languages/*.po~
 # The bundled server's own uninstall.php is never run (it is not a registered
 # plugin); Migrator's uninstall.php drops its tables and options.
 /lib/reprint-server-wp/uninstall.php
+
+# Session notes and agent config never ship.
+/HANDOFF.md
+/CLAUDE.md
+/AGENTS.md
+/.claude
+/.agents
+/.cursor
