@@ -1,6 +1,6 @@
 === Migrator - Site Migration and Backup ===
 Contributors: motylanogha
-Tags: backup, migration, migrate, clone, restore
+Tags: backup, migration, migrate, site migration, wordpress backup
 Requires at least: 6.5
 Tested up to: 7.2
 Requires PHP: 8.1
