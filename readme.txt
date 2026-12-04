@@ -4,7 +4,7 @@ Tags: backup, migration, migrate, site migration, wordpress backup
 Requires at least: 6.5
 Tested up to: 7.2
 Requires PHP: 8.1
-Stable tag: 1.13.6
+Stable tag: 1.13.7
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -201,6 +201,8 @@ It is Migrator's own streaming format, not a ZIP. For a copy that opens anywhere
 
 Only where you tell it to. Migrator creates no account and calls no service of ours. Backups stay in `wp-content/migrator-backups` unless you add an off-site destination (an FTP or FTPS server, or a folder outside the web root), and then a copy goes there. Scheduled backups older than your retention setting are deleted automatically.
 
+When you delete the plugin it removes its settings, its scheduled events and the `wp-content/migrator-backups` folder with every archive in it. Copies already sent to an FTP server or an outside folder are not touched. The settings and tables of the standalone migration add-on, which Migrator bundles, stay while that add-on's own plugin folder is installed.
+
 If you switch on Pull and Push, a site holding your connection token or an enrolled key can download this site's files and database, user password hashes included. It is off by default, nothing is answered without that credential, and you can switch it off again when the move is done.
 
 = How do I copy a live site to another server without downloading a backup? =
@@ -248,11 +250,15 @@ Plogins Migrator is fully translatable and ships the `plogins-migrator.pot` temp
 
 == Privacy ==
 
-Migrator writes backup archives (the whole database and files of your site) to a private folder under wp-content and, only if you configure it, copies them to an FTP server you name; it also stores its settings in your WordPress database, sets no cookies and sends no data to plogins.com.
+Migrator writes backup archives (the whole database and files of your site) to a private folder under wp-content and, only if you configure it, copies them to an FTP server you name; it also stores its settings in your WordPress database, sets no cookies and sends no data to plogins.com. Deleting the plugin removes the settings and the backup folder, but not copies already sent to an FTP server or an outside folder.
 
 Full details: [plogins.com/plogins-migrator/privacy/](https://plogins.com/plogins-migrator/privacy/)
 
 == Changelog ==
+
+= 1.13.7 =
+* Fixed: the readme now says what uninstall keeps: copies already sent to an FTP server or an outside folder, and the settings and tables of the standalone migration add-on while its plugin is installed.
+
 
 = 1.13.6 =
 * Removed an unused field from the PRO notice config that still carried old release wording.
