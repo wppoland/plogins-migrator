@@ -2,7 +2,9 @@
 /**
  * Uninstall cleanup. Removes every option Migrator writes, the working tables
  * of the bundled Reprint code, its cron events and its private working
- * directory (archives and any in-progress job state). Nothing is left behind.
+ * directory (archives and any in-progress job state). Kept on purpose: the
+ * shared Reprint options and tables while a standalone Reprint plugin folder
+ * exists, and copies already sent to an off-site destination.
  *
  * @package Migrator
  */
