@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Migrator 0.3.1\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/plogins-migrator\n"
-"POT-Creation-Date: 2026-11-23T09:47:52+00:00\n"
+"POT-Creation-Date: 2026-12-04T13:48:09+00:00\n"
 "PO-Revision-Date: 2026-06-23T12:59:29+00:00\n"
 "Last-Translator: motylanogha <szatkowski.mariusz@gmail.com>\n"
 "Language-Team: German <de@li.org>\n"
@@ -1964,6 +1964,12 @@ msgstr ""
 
 #: templates/schedule-page.php:355
 msgid "No scheduled backups yet. The first one appears here after a run."
+msgstr ""
+
+#. translators: %s: link to the privacy notice
+#: src/Admin/Page.php:151
+#, php-format
+msgid "What this plugin stores and sends is described at %s."
 msgstr ""
 
 #, php-format

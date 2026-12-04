@@ -29,6 +29,7 @@ final class Page implements HasHooks
     {
         add_action('admin_menu', [$this, 'registerMenu']);
         add_action('admin_enqueue_scripts', [$this, 'enqueue']);
+        add_action('admin_init', [$this, 'addPrivacyPolicyContent']);
         add_filter('plugin_action_links_' . plugin_basename(\Migrator\PLUGIN_FILE), [$this, 'actionLinks']);
         $this->proUpsell()->registerHooks();
     }
@@ -132,5 +133,24 @@ final class Page implements HasHooks
                 'srSkipped'     => __('Skipped (no primary key):', 'plogins-migrator'),
             ],
         ]);
+    }
+
+    /**
+     * Adds a pointer to the plugin's privacy notice to the Privacy Policy guide.
+     */
+    public function addPrivacyPolicyContent(): void
+    {
+        if (! function_exists('wp_add_privacy_policy_content')) {
+            return;
+        }
+
+        wp_add_privacy_policy_content(
+            'Migrator - Site Migration and Backup',
+            wp_kses_post(wpautop(sprintf(
+                /* translators: %s: link to the privacy notice */
+                __('What this plugin stores and sends is described at %s.', 'plogins-migrator'),
+                '<a href="https://plogins.com/plogins-migrator/privacy/">plogins.com/plogins-migrator/privacy/</a>',
+            ))),
+        );
     }
 }
