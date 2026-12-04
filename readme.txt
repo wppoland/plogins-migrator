@@ -246,6 +246,12 @@ See the grid above for all five competitors. Vendor details as of July 2026.
 
 Plogins Migrator is fully translatable and ships the `plogins-migrator.pot` template. Translations are delivered by WordPress.org language packs from translate.wordpress.org, which is where Polish, German and Spanish are being contributed; the package itself carries no compiled translation files.
 
+== Privacy ==
+
+Migrator writes backup archives (the whole database and files of your site) to a private folder under wp-content and, only if you configure it, copies them to an FTP server you name; it also stores its settings in your WordPress database, sets no cookies and sends no data to plogins.com.
+
+Full details: [plogins.com/plogins-migrator/privacy/](https://plogins.com/plogins-migrator/privacy/)
+
 == Changelog ==
 
 = 1.13.6 =

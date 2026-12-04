@@ -4,7 +4,7 @@ msgstr ""
 "Project-Id-Version: Plugins - Migrator &#8211; Site Migration and Backup - "
 "Stable (latest release)\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/plogins-migrator\n"
-"POT-Creation-Date: 2026-11-23T09:47:52+00:00\n"
+"POT-Creation-Date: 2026-12-04T13:48:09+00:00\n"
 "PO-Revision-Date: 2026-07-15 09:54:08+0000\n"
 "Language: es\n"
 "MIME-Version: 1.0\n"
@@ -1961,6 +1961,12 @@ msgstr ""
 
 #: templates/schedule-page.php:355
 msgid "No scheduled backups yet. The first one appears here after a run."
+msgstr ""
+
+#. translators: %s: link to the privacy notice
+#: src/Admin/Page.php:151
+#, php-format
+msgid "What this plugin stores and sends is described at %s."
 msgstr ""
 
 #, php-format
