@@ -9,7 +9,7 @@
     "require-dev": {
         "dealerdirect/phpcodesniffer-composer-installer": "^1.0",
         "php-stubs/woocommerce-stubs": "^10.8",
-        "php-stubs/wp-cli-stubs": "^2.10",
+        "php-stubs/wp-cli-stubs": "^3.0",
         "phpstan/phpstan": "^1.10",
         "szepeviktor/phpstan-wordpress": "^1.3",
         "wp-coding-standards/wpcs": "^3.0"
